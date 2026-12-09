@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <title>Student CRUD</title>
+</head>
+
+<body>
+    <div class="container mt-4">
+        <h2 class="text-center mb-4">Student Management</h2>
+        <form id="stdForm">
+            <div class="form-group">
+                <label>first Name</label>
+                <input type="text" id="fname" class="form-control">
+            </div>
+            <div class="form-group-group">
+                <label>last Name</label>
+                <input type="text" id="lname" class="form-control">
+            </div>
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="email" class="form-control">
+            </div>
+            <div class="form-group">
+                <label>Contact</label>
+                <input type="text" id="contact" class="form-control">
+            </div>
+
+            <div class="form-group">
+                <label>Age</label>
+                <input type="number" id="age" class="form-control">
+            </div>
+
+            <div class="from-group">
+                <label>Gender</label>
+                <select id="gender" class="from-control">
+                    <option value="">select gender</option>
+                    <option value="male">male</option>
+                    <option value="female">female</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Blood Group</label>
+                <select id="bGroup" class="form-control">
+                    <option value="">Select Blood Group</option>
+                    <option value="A+">A+</option>
+                    <option value="B+">B+</option>
+                    <option value="O+">O+</option>
+                    <option value="AB+">AB+</option>
+                    <option value="O-">O-</option>
+                </select>
+            </div>
+            <button type="submit" class="btn btn-primary" id="onSubmit">Add Student</button>
+
+        </form>
+        <hr>
+        <table class="table table-bordered mt-4">
+            <thead>
+                <tr>
+                    <th>Sr No</th>
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                    <th>Email</th>
+                    <th>Contact</th>
+                    <th>Age</th>
+                    <th>Gender</th>
+                    <th>Blood Group</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="stdContainer"></tbody>
+        </table>
+    </div>
+    <script src="./assets/js/app.js"></script>
+</body>
+
+</html>
